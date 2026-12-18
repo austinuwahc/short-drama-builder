@@ -1,0 +1,9 @@
+*.mp4
+*.mkv
+*.wav
+*.f32
+*.ass
+list.txt
+endframe.png
+words.json
+__pycache__/
