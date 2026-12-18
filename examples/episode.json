@@ -1,0 +1,56 @@
+{
+  "clips": [
+    "clip1.mp4",
+    "clip2.mp4"
+  ],
+  "trim": [
+    null,
+    [
+      0,
+      14.5
+    ]
+  ],
+  "hook": [
+    "SHE RIPPED HER OWN DRESS...",
+    "THEN BLAMED HIM"
+  ],
+  "recap": null,
+  "script": [
+    "Help! Jayden attacked me!",
+    "What? I didn't touch you!",
+    "What's going on?"
+  ],
+  "sfx": [
+    {
+      "type": "whoosh",
+      "t": 0.4,
+      "gain": 0.8
+    },
+    {
+      "type": "hit",
+      "t": 2.25,
+      "gain": 0.9
+    },
+    {
+      "type": "heart",
+      "t": 11.5,
+      "len": 3,
+      "gain": 0.5
+    },
+    {
+      "type": "boom",
+      "t": 28.4,
+      "gain": 0.8
+    }
+  ],
+  "music": "music.mp3",
+  "music_at": 23.5,
+  "music_level": 0.22,
+  "question": "WHO DO YOU BELIEVE?",
+  "next": "EPISODE TWO TOMORROW 7PM",
+  "end_len": 2.5,
+  "end_y": 880,
+  "poster": "poster.jpg",
+  "whisper_model": "small",
+  "out": "My-Drama-Episode-1.mp4"
+}
